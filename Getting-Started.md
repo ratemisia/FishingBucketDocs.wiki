@@ -59,8 +59,8 @@ To set a proxy as the spotlight, the syntax would be:
 where `proxies` is the name or ID of the proxy to set.
 
 To automatically proxy messages as the spotlight, the syntax would be:
-Multiple proxies can be set as the spotlight at the same time.
-### Proxy Setting
+
+`fish!autoproxy spotlight`
 ### Autoproxy Scope
 ## Adding Tags
 Tags are a way of organizing and grouping proxies. They can be created and adjusted in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!tag`.  
