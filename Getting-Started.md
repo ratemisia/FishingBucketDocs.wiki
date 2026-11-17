@@ -1,6 +1,9 @@
 This page will guide you on connecting your account to FishingBucket, proxy creation and management, and commonly used commands.
 # First-Time Setup
 Before you can use FishingBucket, there is a short setup process.
+* If you're a user setting up proxies in FishingBucket for the first time, [click here](#for-users) to jump to the user guide.
+* If you're the owner of a Fluxer community and you want to invite FishingBucket to your community, [click here](#inviting-fishingbucket-on-fluxer) to jump to the community owner guide.
+* If you're the owner of a Discord server and you want to invite FishingBucket to your server, [click here](#inviting-fishingbucket-on-discord) to jump to the server owner guide.
 ## For Users
 ### Proxies and Triggers
 You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.
