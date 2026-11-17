@@ -9,7 +9,7 @@ For instance, to register a proxy named Bob which can be triggered with the mess
 
 `fish!register Bob Bob:{}`
 
-To register a proxy named Proxy McProxyFace which can be triggered with the string `Hello, my name is Proxy McProxyFace -pmp`, the syntax would be:
+To register a proxy named Proxy McProxyFace which can be triggered with the message `Hello, my name is Proxy McProxyFace -pmp`, the syntax would be:
 
 `fish!register "Proxy McProxyFace" {}-pmp`
 ### Editing Proxies
