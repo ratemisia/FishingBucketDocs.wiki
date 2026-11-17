@@ -2,8 +2,16 @@ This page will guide you on connecting your account to FishingBucket, proxy crea
 # First-Time Setup
 Before you can use FishingBucket, there is a short setup process.
 ## For Users
-### Making, Editing, and Deleting Proxies
-You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. To see how it is used, run `fish!help register`.
+### Proxies and Triggers
+You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it.
+* Names that include a space must be surrounded by "double quotes".
+* Triggers are written as the characters `{}` surrounded by any sequence of characters.
+For instance, to register a proxy named Bob which can be triggered with the string `Bob: text`, the syntax would be:
+`fish!register Bob Bob:{}`
+To register a proxy named Proxy McProxyFace which can be triggered with the string `text -pmp`, the syntax would be:
+`fish!register "Proxy McProxyFace" {}-pmp`
+### Editing Proxies
+### Connecting More Accounts
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
 Fluxer is FishingBucket's primary platform. The Fluxer support community can be found at [https://fluxer.gg/jpXCwfto](https://fluxer.gg/jpXCwfto), and the bot can be invited to your community [here](https://web.fluxer.app/oauth2/authorize?client_id=1471373152818077943&scope=bot&permissions=137976212560).
