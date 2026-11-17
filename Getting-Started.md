@@ -8,8 +8,11 @@ You can make your first proxy by joining a server with FishingBucket and running
 * Triggers are written as the characters `{}` surrounded by any sequence of characters.
 
 For instance, to register a proxy named Bob which can be triggered with the string `Bob: text`, the syntax would be:
+
 `fish!register Bob Bob:{}`
+
 To register a proxy named Proxy McProxyFace which can be triggered with the string `text -pmp`, the syntax would be:
+
 `fish!register "Proxy McProxyFace" {}-pmp`
 ### Editing Proxies
 ### Connecting More Accounts
