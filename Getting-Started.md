@@ -1,0 +1,1 @@
+This page will guide you on connecting your account to FishingBucket, proxy creation and management, and commonly used commands.
