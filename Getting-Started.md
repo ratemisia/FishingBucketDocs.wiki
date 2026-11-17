@@ -47,8 +47,9 @@ To _remove all_ triggers from Proxy McProxyFace, the syntax would be:
 Tags are a way of organizing and grouping proxies. They can be created and adjusted in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!tag`.  
 The syntax for adding, editing, and removing tags can be found by the command `fish!help tag_commands`.
 ### Connecting More Accounts
-The same set of FishingBucket proxies and tags can be used by multiple accounts across Fluxer and Discord. To connect another account to your existing FishingBucket system, start by running the command `fish!link initiate` on the account with the existing system.  
+The same set of FishingBucket proxies and tags can be used by multiple accounts across Fluxer and Discord. To connect another account to your existing FishingBucket system, start by running the command `fish!link initiate` on the account with the existing system.
 
+FishingBucket will send you a direct message with a command to execute. You should execute this entire command on the account you want to connect to the system.
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
 Fluxer is FishingBucket's primary platform. The Fluxer support community can be found at [https://fluxer.gg/jpXCwfto](https://fluxer.gg/jpXCwfto), and the bot can be invited to your community [here](https://web.fluxer.app/oauth2/authorize?client_id=1471373152818077943&scope=bot&permissions=137976212560).
