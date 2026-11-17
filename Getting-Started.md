@@ -31,15 +31,15 @@ Proxies can have several fields of information associated with them. These field
 * To set a proxy's **avatar**, the syntax is `fish!set avatar <proxy: proxy> [url: url]`, where `proxy` is the name or ID of a proxy, and `url` is a link to the image. The image can also be sent as an attachment to the message.
 * To update a proxy's **triggers**, the syntax is `fish!set triggers <proxy: proxy> <mode: 'set' OR 'add' OR 'remove'> [trigger: template]`, where `proxy` is the name or ID of a proxy, `mode` is the action to perform, and `trigger` is the trigger template as explained above.
 
-For instance, to replace our proxy Bob's old trigger with the new trigger `{}-Bob`, the syntax would be:
+For instance, to _replace_ our proxy Bob's old trigger with the new trigger `{}-Bob`, the syntax would be:
 
 `fish!set triggers Bob set {}-Bob`
 
-To add a second trigger to our proxy Proxy McProxyFace in the format `pmp:{}`, the syntax would be:
+To _add a second trigger_ to our proxy Proxy McProxyFace in the format `pmp:{}`, the syntax would be:
 
 `fish!set triggers 0x28ebb add pmp:{}`
 
-To remove all triggers from Proxy McProxyFace, the syntax would be:
+To _remove all_ triggers from Proxy McProxyFace, the syntax would be:
 
 `fish!set triggers "Proxy McProxyFace" remove`
 * A complete list of fields and their syntax can be found by the command `fish!help proxy_action_commands`.
