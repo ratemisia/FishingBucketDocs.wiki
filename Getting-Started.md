@@ -42,6 +42,26 @@ To _remove all_ triggers from Proxy McProxyFace, the syntax would be:
 
 `fish!set triggers "Proxy McProxyFace" remove`
 * A complete list of fields and their syntax can be found by the command `fish!help proxy_action_commands`.
+## Autoproxy and Spotlight
+FishingBucket's "autoproxy" is a system for selecting proxies to be automatically triggered when chatting. This prevents having to type the trigger with every message, making fast and casual exchanges more convenient for users. There are four autoproxy settings: latch, proxy, spotlight, and none. The syntax of autoproxy is `fish!autoproxy <setting: 'latch' OR 'spotlight' OR boolean OR proxy> [mode: 'global' OR 'community'] [expiration: 'never' OR duration]`, where `setting` is the desired autoproxy setting, `mode` is the [autoproxy scope](#autoproxy-scope),  and `expiration` is an optional time until autoproxy is disabled.
+### Latch Setting
+Latch mode automatically proxies all messages as the last proxy triggered. For instance, if you trigger the proxy Bob by sending a message `Bob: Hi everyone!`, then send another message `How are you?`, the second message will be automatically proxied as Bob.
+
+To enable latch mode globally (in all communities), send the command `fish!autoproxy latch`. To enable latch mode in the current community, send the command `fish!autoproxy latch community`. To enable latch mode globally, but automatically disable it after 2 hours, send the command `fish!autoproxy latch global 2h`.
+### Proxy Setting
+Proxy mode automatically proxies all messages as one specific proxy. For instance, if you set Bob as the autoproxy by running `fish!autoproxy proxy`, then send a message as Proxy McProxyFace `pmp: Hi everyone!`, then send another message `How are you?`, the last message will be automatically proxied as Bob.
+### Spotlight Setting
+Spotlight mode is an alternative to proxy mode which can be used to quickly change the autoproxy target. Multiple proxies can be in the spotlight at the same time, in which case the first spotlight will always be autoproxied. Plural users can employ multiple spotlights to track [co-fronting](https://pluralpedia.org/w/Co-fronting) status. To use spotlight mode, you have to first set a proxy (or several proxies) as your account's spotlight.
+To set a proxy as the spotlight, the syntax would be:
+
+`fish!spot set [proxies: proxy(s)]`
+
+where `proxies` is the name or ID of the proxy to set.
+
+To automatically proxy messages as the spotlight, the syntax would be:
+Multiple proxies can be set as the spotlight at the same time.
+### Proxy Setting
+### Autoproxy Scope
 ## Adding Tags
 Tags are a way of organizing and grouping proxies. They can be created and adjusted in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!tag`.  
 The syntax for adding, editing, and removing tags can be found by the command `fish!help tag_commands`.
