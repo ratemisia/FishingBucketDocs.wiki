@@ -8,11 +8,16 @@ Before you can use FishingBucket, there is a short setup process.
 ### Proxies and Triggers
 You can make your first proxy by using the [Web Dashboard](https://fishingbucket.org/dashboard), or joining a server with FishingBucket and running the command `fish!register`.
 
-The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.  
+The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.
+
 For instance, to register a proxy named Bob which can be triggered with the message `Bob: Hello, my name is Bob`, the syntax would be:  
-`fish!register Bob Bob:{}`  
-To register a proxy named Proxy McProxyFace which can be triggered with the message `Hello, my name is Proxy McProxyFace -pmp`, the syntax would be:  
-`fish!register "Proxy McProxyFace" {}-pmp`  
+
+`fish!register Bob Bob:{}`
+
+To register a proxy named Proxy McProxyFace which can be triggered with the message `Hello, my name is Proxy McProxyFace -pmp`, the syntax would be:
+
+`fish!register "Proxy McProxyFace" {}-pmp`
+
 When a proxy is registered, FishingBucket will send a confirmation message similar to this one:
 > **Proxy McProxyFace (`0x28ebb`)**  
 > Proxy **Proxy McProxyFace** is registered with an ID of `0x28ebb`!  
@@ -23,13 +28,20 @@ The string starting with `0x` is your proxy's ID. You can refer to the proxy in 
 ### Editing Proxies
 Proxies can have several fields of information associated with them. These fields can be edited in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!set`.  
 To set a proxy's avatar, the syntax is `fish!set avatar <proxy: proxy> [url: url]`, where `proxy` is the name or ID of a proxy, and `url` is a link to the image. The image can also be sent as an attachment to the message.  
-To update a proxy's triggers, the syntax is `fish!set triggers <proxy: proxy> <mode: 'set' OR 'add' OR 'remove'> [trigger: template]`, where `proxy` is the name or ID of a proxy, `mode` is the action to perform, and `trigger` is the trigger template as explained above.  
-For instance, to replace our proxy Bob's old trigger with the new trigger `{}-Bob`, the syntax would be:  
-`fish!set triggers Bob set {}-Bob`  
-To add a second trigger to our proxy Proxy McProxyFace in the format `pmp:{}`, the syntax would be:  
-`fish!set triggers 0x28ebb add pmp:{}`  
+To update a proxy's triggers, the syntax is `fish!set triggers <proxy: proxy> <mode: 'set' OR 'add' OR 'remove'> [trigger: template]`, where `proxy` is the name or ID of a proxy, `mode` is the action to perform, and `trigger` is the trigger template as explained above.
+
+For instance, to replace our proxy Bob's old trigger with the new trigger `{}-Bob`, the syntax would be:
+
+`fish!set triggers Bob set {}-Bob`
+
+To add a second trigger to our proxy Proxy McProxyFace in the format `pmp:{}`, the syntax would be:
+
+`fish!set triggers 0x28ebb add pmp:{}`
+
 To remove all triggers from Proxy McProxyFace, the syntax would be:
-`fish!set triggers "Proxy McProxyFace" remove`  
+
+`fish!set triggers "Proxy McProxyFace" remove`
+
 ### Connecting More Accounts
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
