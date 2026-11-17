@@ -20,8 +20,8 @@ To register a proxy named Proxy McProxyFace which can be triggered with the mess
 
 When a proxy is registered, FishingBucket will send a confirmation message similar to this one:
 > **Bob (`0x28eba`)**
-> Proxy **Bob** is registered with an ID of `0x28eba`!
-> Say hello with it by typing `Bob:hello`
+Proxy **Bob** is registered with an ID of `0x28eba`!
+Say hello with it by typing `Bob:hello`
 
 The string starting with `0x` is your proxy's ID. You can refer to the proxy in future commands with either its name (`Bob` in this case) or its ID (`0x28eba` in this case).
 
