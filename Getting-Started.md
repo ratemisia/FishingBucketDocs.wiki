@@ -26,9 +26,10 @@ When a proxy is registered, FishingBucket will send a confirmation message simil
 The string starting with `0x` is your proxy's ID. You can refer to the proxy in future commands with either its name (`"Proxy McProxyFace"` in this case) or its ID (`0x28ebb` in this case).
 
 ### Editing Proxies
-Proxies can have several fields of information associated with them. These fields can be edited in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!set`.  
-To set a proxy's avatar, the syntax is `fish!set avatar <proxy: proxy> [url: url]`, where `proxy` is the name or ID of a proxy, and `url` is a link to the image. The image can also be sent as an attachment to the message.  
-To update a proxy's triggers, the syntax is `fish!set triggers <proxy: proxy> <mode: 'set' OR 'add' OR 'remove'> [trigger: template]`, where `proxy` is the name or ID of a proxy, `mode` is the action to perform, and `trigger` is the trigger template as explained above.
+Proxies can have several fields of information associated with them. These fields can be edited in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!set`.
+
+* To set a proxy's **avatar**, the syntax is `fish!set avatar <proxy: proxy> [url: url]`, where `proxy` is the name or ID of a proxy, and `url` is a link to the image. The image can also be sent as an attachment to the message.
+* To update a proxy's **triggers**, the syntax is `fish!set triggers <proxy: proxy> <mode: 'set' OR 'add' OR 'remove'> [trigger: template]`, where `proxy` is the name or ID of a proxy, `mode` is the action to perform, and `trigger` is the trigger template as explained above.
 
 For instance, to replace our proxy Bob's old trigger with the new trigger `{}-Bob`, the syntax would be:
 
@@ -41,7 +42,7 @@ To add a second trigger to our proxy Proxy McProxyFace in the format `pmp:{}`, t
 To remove all triggers from Proxy McProxyFace, the syntax would be:
 
 `fish!set triggers "Proxy McProxyFace" remove`
-
+* A complete list of fields and their syntax can be found by the command `fish!help proxy_action_commands`.
 ### Connecting More Accounts
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
