@@ -3,9 +3,7 @@ This page will guide you on connecting your account to FishingBucket, proxy crea
 Before you can use FishingBucket, there is a short setup process.
 ## For Users
 ### Proxies and Triggers
-You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it.
-* Names that include a space must be surrounded by "double quotes".
-* Triggers are written as the string `{}` surrounded by any sequence of characters.
+You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.
 
 For instance, to register a proxy named Bob which can be triggered with the string `Bob: text`, the syntax would be:
 
