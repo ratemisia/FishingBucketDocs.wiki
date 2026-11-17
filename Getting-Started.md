@@ -6,7 +6,9 @@ Before you can use FishingBucket, there is a short setup process.
 * If you're the owner of a Discord server and you want to invite FishingBucket to your server, [click here](#inviting-fishingbucket-on-discord) to jump to the server owner guide.
 ## For Users
 ### Proxies and Triggers
-You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.
+You can make your first proxy by using the [Web Dashboard](https://fishingbucket.org/dashboard), or joining a server with FishingBucket and running the command `fish!register`.
+
+The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.
 
 For instance, to register a proxy named Bob which can be triggered with the message `Bob: Hello, my name is Bob`, the syntax would be:
 
@@ -15,7 +17,18 @@ For instance, to register a proxy named Bob which can be triggered with the mess
 To register a proxy named Proxy McProxyFace which can be triggered with the message `Hello, my name is Proxy McProxyFace -pmp`, the syntax would be:
 
 `fish!register "Proxy McProxyFace" {}-pmp`
+
+When a proxy is registered, FishingBucket will send a confirmation message similar to this one:
+> **Bob (`0x28eba`)**
+> Proxy **Bob** is registered with an ID of `0x28eba`!
+> Say hello with it by typing `Bob:hello`
+
+The string starting with `0x` is your proxy's ID. You can refer to the proxy in future commands with either its name (`Bob` in this case) or its ID (`0x28eba` in this case).
+
 ### Editing Proxies
+Proxies can have several fields of information associated with them. These fields can be edited in the [Web Dashboard](https://fishingbucket.org/dashboard), or using the command `fish!set`.
+
+To set a proxy's avatar, the syntax is `fish!set avatar <proxy: proxy> [url: url]`, where `proxy` is the name or internal ID
 ### Connecting More Accounts
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
