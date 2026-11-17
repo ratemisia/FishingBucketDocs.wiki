@@ -5,11 +5,11 @@ Before you can use FishingBucket, there is a short setup process.
 ### Proxies and Triggers
 You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. The syntax is `fish!register <name: string> <trigger: template>`, where `name` is the name you want to use for the proxy, and `trigger` is the tag you use to activate it. Names that include a space must be surrounded by "double quotes". Triggers are written as the string `{}` surrounded by any sequence of characters.
 
-For instance, to register a proxy named Bob which can be triggered with the string `Bob: text`, the syntax would be:
+For instance, to register a proxy named Bob which can be triggered with the message `Bob: Hello, my name is Bob`, the syntax would be:
 
 `fish!register Bob Bob:{}`
 
-To register a proxy named Proxy McProxyFace which can be triggered with the string `text -pmp`, the syntax would be:
+To register a proxy named Proxy McProxyFace which can be triggered with the string `Hello, my name is Proxy McProxyFace -pmp`, the syntax would be:
 
 `fish!register "Proxy McProxyFace" {}-pmp`
 ### Editing Proxies
