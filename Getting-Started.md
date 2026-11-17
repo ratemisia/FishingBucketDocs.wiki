@@ -2,7 +2,8 @@ This page will guide you on connecting your account to FishingBucket, proxy crea
 # First-Time Setup
 Before you can use FishingBucket, there is a short setup process.
 ## For Users
-
+### Making, Editing, and Deleting Proxies
+You can make your first proxy by joining a server with FishingBucket and running the command `fish!register`. To see how it is used, run `fish!help register`.
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
 Fluxer is FishingBucket's primary platform. The Fluxer support community can be found at [https://fluxer.gg/jpXCwfto](https://fluxer.gg/jpXCwfto), and the bot can be invited to your community [here](https://web.fluxer.app/oauth2/authorize?client_id=1471373152818077943&scope=bot&permissions=137976212560).
