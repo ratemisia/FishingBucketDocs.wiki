@@ -50,7 +50,8 @@ The syntax for adding, editing, and removing tags can be found by the command `f
 The same set of FishingBucket proxies and tags can be used by multiple profiles across Fluxer and Discord. To connect another profile to your existing FishingBucket account, start by running the command `fish!link initiate` on the profile with the existing account.
 
 FishingBucket will send you a direct message with a command to execute. You should execute this entire command on the profile you want to connect to the FishingBucket account. The link code expires after some time, so this should be done quickly.  
-The profile to be linked must not already be connected to a FishingBucket account. If the target profile already has an account, it _(and all of its existing proxies and tags)_ can be deleted with the command `fish!account delete`.
+The profile to be linked must not already be connected to a FishingBucket account. If the target profile already has an account, it _(and all of its existing proxies and tags)_ can be deleted with the command `fish!account delete`.  
+To unlink a profile from your FishingBucket account, that profile should run the command `fish!unlink`.
 ## For Community Owners
 ### Inviting FishingBucket on Fluxer
 Fluxer is FishingBucket's primary platform. The Fluxer support community can be found at [https://fluxer.gg/jpXCwfto](https://fluxer.gg/jpXCwfto), and the bot can be invited to your community [here](https://web.fluxer.app/oauth2/authorize?client_id=1471373152818077943&scope=bot&permissions=137976212560).
